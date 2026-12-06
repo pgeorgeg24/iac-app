@@ -1,0 +1,23 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+*.tfplan
+
+# Provider lock files
+.crash.log
+
+# Environment files
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+
+# IDE
+.vscode/
+.idea/
