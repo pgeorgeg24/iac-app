@@ -21,3 +21,9 @@ logs/
 # IDE
 .vscode/
 .idea/
+
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+*.tfplan
